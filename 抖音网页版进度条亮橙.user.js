@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         抖音网页版进度条亮橙
 // @namespace    https://www.douyin.com/
-// @version      1.1.1
+// @version      1.1.2
 // @license      MIT
 // @description  把抖音网页版视频播放器的进度条改成亮橙色：已播放段、缓冲段、轨道和滑块
-// @author       ONLY L
+// @author       ONLY LEO
 // @match        https://www.douyin.com/*
 // @run-at       document-start
 // @grant        none
