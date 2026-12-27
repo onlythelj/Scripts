@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         虎牙·卡片右键/免登录画质/广告鼠标点击净化
 // @namespace    local.huya.suite
-// @version      3.4.7
+// @version      3.4.8
 // @license      MIT
 // @description  直播分类卡片右键即直播间链接 · 免登录自动切换高画质 · 全站广告净化 + 鼠标拾取屏蔽 + 剧场模式
-// @author       ONLY L
+// @author       ONLY LEO
 // @match        *://*.huya.com/*
 // @grant        unsafeWindow
 // @grant        GM_getValue
@@ -19,7 +19,7 @@
 /*
  * 脚本初衷是因为在直播分类的直播间卡片中右键只指向了直播间封面图片，没有指向链接可得的“新标签页/无痕窗口/隐私窗口打开”的选项。
  * 
- * 解决后加入了画质和净化功能，代码使用ai工具，未参考其他作者来源。
+ * 解决后加入了画质和净化功能。
  * 
  * 画质默认选10M以内最高选项，不同需求在播放器自行切换。
  * 
@@ -33,7 +33,7 @@
    * 0. 公共层：环境 / 存储 / 工具
    * ========================================================== */
 
-  const VERSION = '3.4.7';
+  const VERSION = '3.4.8';
   const IS_TOP = (() => { try { return window.top === window.self; } catch (e) { return false; } })();
   const HAS_GM = typeof GM_getValue === 'function' && typeof GM_setValue === 'function';
   const W = (typeof unsafeWindow !== 'undefined' && unsafeWindow) ? unsafeWindow : window;
